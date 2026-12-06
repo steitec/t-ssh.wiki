@@ -20,7 +20,7 @@ the small keyboard does not have (Esc, Ctrl, Tab, arrows, `| ~ { } [ ]` …).
 
 ## Pages
 
-- [[Installation]] – T-Boot catalog, release image, building from source
+- [[Installation]] – step by step with T-Boot (recommended), flashing the `.bin`, building from source
 - [[Connections]] – list, favorites, editor, quick connect, host keys
 - [[Terminal]] – controls, key bar, session menu, fonts, history
 - [[Keys and login|Keys-and-login]] – passwords, private keys on the SD card

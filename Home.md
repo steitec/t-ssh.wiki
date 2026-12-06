@@ -28,6 +28,7 @@ the small keyboard does not have (Esc, Ctrl, Tab, arrows, `| ~ { } [ ]` …).
 - [[USB tools|USB-Tools]] – screenshots and remote control over USB
 - [[Troubleshooting]] – connection errors, keys, display
 - [[Development]] – project layout, tests, terminal emulation
+- [[Changelog]] – all versions and their changes
 
 ## License
 

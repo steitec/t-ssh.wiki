@@ -24,9 +24,9 @@ Installed firmwares in the slots stay where they are.
 T-Boot starts on every power-on. If *Auto-boot last slot* is on, a countdown starts the last firmware; touch the
 screen or move the trackball to stay in T-Boot.
 
-<img src="images/install-dashboard.png" alt="T-Boot dashboard" width="400">
+**Before:** the dashboard with Meshtastic in slot 1 and t-64 in slot 2.
 
-*The dashboard (this one already shows t-SSH in slot 2, the result of the steps below).*
+<img src="images/install-before.png" alt="T-Boot dashboard before: Meshtastic and t-64" width="400">
 
 ### 1. Connect to WiFi
 
@@ -58,9 +58,9 @@ If the slot is occupied, T-Boot asks first. Here slot 2 holds t-64:
 
 <img src="images/install-confirm.png" alt="Overwrite slot 2 with t-SSH?" width="400">
 
-**Overwrite** replaces the firmware. The **data folder of the slot is kept** (connections, host keys and settings of
-an earlier t-SSH in that slot stay; data of the old firmware stays too). To start clean, open **Slots** on the dashboard and
-tap **✕ Data** next to the slot (clears its folder and settings).
+**Overwrite** replaces the firmware. The **data folder of the slot is kept**: connections, host keys and settings of
+an earlier t-SSH in that slot stay, and so do the old firmware's data. To start clean, open **Slots** on the
+dashboard and tap **✕ Data** next to the slot (clears its folder and settings).
 
 ### 5. Download and install
 
@@ -74,13 +74,16 @@ half a minute.
 
 ### 6. Start t-SSH
 
-On the dashboard slot 2 now shows **t-SSH (SSH Terminal)** with its version. Tap it, or roll the trackball onto it and
-click.
+Tap **Start now**, or on the dashboard tap the t-SSH tile (or roll the trackball onto it and click).
 
 <img src="images/install-started.png" alt="t-SSH connection list" width="400">
 
 t-SSH starts with the connection list (empty on the first start; the screenshot shows sample connections). Continue
 with [[Connections]].
+
+**After:** back in T-Boot, slot 2 shows **t-SSH (SSH Terminal)** with its version.
+
+<img src="images/install-dashboard.png" alt="T-Boot dashboard after: Meshtastic and t-SSH" width="400">
 
 **Back to T-Boot:** **Settings → Back to T-Boot** in t-SSH, the session menu, or switch the T-Deck off and on.
 

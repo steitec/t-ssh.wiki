@@ -17,7 +17,7 @@ The screenshots show a T-Deck with Meshtastic in slot 1 and the C64 emulator t-6
 ### 0. T-Boot
 
 If T-Boot is not on the T-Deck yet, install it first: open
-**[steitec.github.io/t-boot](https://steitec.github.io/t-boot/)** in Chrome or Edge, connect the T-Deck by USB and
+**[steitec.github.io/t-boot](https://steitec.github.io/t-boot/)** in Chrome, Edge or Firefox (151 or newer), connect the T-Deck by USB and
 click **Install T-Boot** (details in the [T-Boot wiki](https://github.com/steitec/t-boot/wiki/Installation)).
 Installed firmwares in the slots stay where they are.
 
